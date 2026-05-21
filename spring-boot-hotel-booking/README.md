@@ -1,4 +1,4 @@
-# AI Spring Boot Hotel Booking System
+# Spring Boot Hotel Booking System
 
 A comprehensive Spring Boot 4 application implementing a multi-layered RESTful architecture for managing hotel bookings. This project demonstrates enterprise-grade software design patterns, best practices, and technologies.
 
@@ -82,13 +82,6 @@ spring.datasource.password=your_password
 - 🌐 **API**: http://localhost:8080/api/v1
 - 📖 **Swagger UI**: http://localhost:8080/swagger-ui.html
 - 📄 **API Docs**: http://localhost:8080/api-docs
-
-## 📚 Documentation
-
-- **[Quick Start Guide](QUICKSTART.md)** - Step-by-step setup and getting started
-- **[Architecture Documentation](ARCHITECTURE.md)** - Detailed system design and patterns
-- **[API Testing Guide](API_TESTING_GUIDE.md)** - Complete API examples with cURL commands
-- **[Database Schema](database_schema.sql)** - SQL schema with sample data
 
 ## 🏛️ Project Architecture
 
@@ -198,19 +191,6 @@ Hotel Booking System
 | API Docs | SpringDoc OpenAPI / Swagger UI |
 | Build Tool | Maven |
 
-## 🎓 Learning Resources
-
-This project demonstrates:
-- ✅ Clean code principles and SOLID design patterns
-- ✅ Layered architectural approach
-- ✅ Spring Boot best practices
-- ✅ RESTful API design
-- ✅ JPA/Hibernate ORM usage
-- ✅ Exception handling strategies
-- ✅ Transaction management
-- ✅ Query optimization techniques
-- ✅ API documentation with Swagger
-- ✅ Data validation and constraints
 
 ## 📊 Sample API Usage
 
@@ -310,50 +290,6 @@ FROM openjdk:17-jdk-slim
 COPY target/ai-spring-boot-hotel-booking-0.0.1-SNAPSHOT.jar app.jar
 ENTRYPOINT ["java","-jar","/app.jar"]
 ```
-
-## 📝 Future Enhancements
-
-- 🔐 Spring Security for authentication/authorization
-- 💳 Payment gateway integration
-- 📧 Email notifications for bookings
-- ⭐ Guest reviews and ratings
-- 🎟️ Promo codes and discounts
-- 📱 Mobile app integration
-- 📊 Admin dashboard
-- 🔍 Advanced search filters
-- 📅 Calendar availability view
-- 🤖 AI-based recommendations
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
-## 👨‍💼 Author
-
-**AI Spring Boot Developer**
-- Created: May 2026
-- Project: Hotel Booking System
-- Version: 1.0.0
-
-## 🆘 Support
-
-For issues or questions:
-- 📖 Check [QUICKSTART.md](QUICKSTART.md) for setup help
-- 📚 Review [ARCHITECTURE.md](ARCHITECTURE.md) for design details
-- 🧪 See [API_TESTING_GUIDE.md](API_TESTING_GUIDE.md) for API usage
-- 🐛 Check application logs for error details
-- 📞 Contact the development team
-
----
 
 **Happy Booking! 🎉**
 
